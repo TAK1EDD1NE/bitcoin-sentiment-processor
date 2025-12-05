@@ -1,0 +1,4 @@
+google-genai
+azure-eventhub
+requests
+python-dotenv
